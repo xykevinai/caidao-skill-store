@@ -1,11 +1,12 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-15 · 共 47 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-15 · 共 48 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
-## 赚钱商机（6）
+## 赚钱商机（7）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
+| 财道自媒体系统（站长自研·官方推荐） `caidao-self-media-system` | [xykevinai/caidao-self-media-system](https://github.com/xykevinai/caidao-self-media-system) | `npx skills add xykevinai/caidao-self-media-system` |
 | 亚马逊选品研究 `amazon-product-research` | [nexscope-ai/amazon-skills](https://github.com/nexscope-ai/amazon-skills) | `npx skills add nexscope-ai/amazon-skills@amazon-product-research` |
 | 跨境电商运营 `cross-border-ecommerce` | [nexscope-ai/ecommerce-skills](https://github.com/nexscope-ai/ecommerce-skills) | `npx skills add nexscope-ai/ecommerce-skills@cross-border-ecommerce` |
 | 定价策略 `pricing-strategy` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@pricing-strategy` |
