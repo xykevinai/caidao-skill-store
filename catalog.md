@@ -1,0 +1,90 @@
+# 财道 Muse 技能商城 · 已审核目录
+
+快照日期：2026-12-15 · 共 47 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+
+## 赚钱商机（6）
+
+| 技能 | 来源仓库 | 安装命令 |
+|---|---|---|
+| 亚马逊选品研究 `amazon-product-research` | [nexscope-ai/amazon-skills](https://github.com/nexscope-ai/amazon-skills) | `npx skills add nexscope-ai/amazon-skills@amazon-product-research` |
+| 跨境电商运营 `cross-border-ecommerce` | [nexscope-ai/ecommerce-skills](https://github.com/nexscope-ai/ecommerce-skills) | `npx skills add nexscope-ai/ecommerce-skills@cross-border-ecommerce` |
+| 定价策略 `pricing-strategy` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@pricing-strategy` |
+| 产品发布策略 `launch-strategy` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@launch-strategy` |
+| 推荐裂变计划 `referral-program` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@referral-program` |
+| 技能创造器 `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@skill-creator` |
+
+## 视频制作（7）
+
+| 技能 | 来源仓库 | 安装命令 |
+|---|---|---|
+| 视频剪辑大师 `video-editing` | [affaan-m/ecc](https://github.com/affaan-m/ecc) | `npx skills add affaan-m/ecc@video-editing` |
+| FFmpeg 影音工坊 `ffmpeg` | [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | `npx skills add digitalsamba/agent-video-toolkit@ffmpeg` |
+| 竖屏短视频工程 `short-form-video` | [iart-ai/tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) | `npx skills add iart-ai/tiktok-video-skills@short-form-video` |
+| HyperFrames 网页视频 `hyperframes` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | `npx skills add heygen-com/hyperframes@hyperframes` |
+| 口播视频精剪 `talking-head-recut` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | `npx skills add heygen-com/hyperframes@talking-head-recut` |
+| 短剧分镜助手 `short-drama-storyboard` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-storyboard` |
+| Remotion 程序化视频 `remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | `npx skills add remotion-dev/skills@remotion-best-practices` |
+
+## 办公效率（5）
+
+| 技能 | 来源仓库 | 安装命令 |
+|---|---|---|
+| Word 文档助手 `docx` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@docx` |
+| PDF 处理助手 `pdf` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@pdf` |
+| PPT 演示助手 `pptx` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@pptx` |
+| 会议纪要助手 `meeting-notes` | [claude-office-skills/skills](https://github.com/claude-office-skills/skills) | `npx skills add claude-office-skills/skills@meeting-notes` |
+| 任务管理助手 `task-management` | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | `npx skills add anthropics/knowledge-work-plugins@task-management` |
+
+## 编程开发（8）
+
+| 技能 | 来源仓库 | 安装命令 |
+|---|---|---|
+| 技能发现器 `find-skills` | [vercel-labs/skills](https://github.com/vercel-labs/skills) | `npx skills add vercel-labs/skills@find-skills` |
+| Phaser 游戏开发 `phaser-core` | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | `npx skills add gamedev-skills/awesome-gamedev-agent-skills@phaser-core` |
+| Chrome 插件开发 `chrome-extensions` | [googlechrome/modern-web-guidance](https://github.com/googlechrome/modern-web-guidance) | `npx skills add googlechrome/modern-web-guidance@chrome-extensions` |
+| React 性能优化 `vercel-react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `npx skills add vercel-labs/agent-skills@vercel-react-best-practices` |
+| 代码审查员 `code-review` | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@code-review` |
+| 网页自动化测试 `webapp-testing` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@webapp-testing` |
+| 前端设计大师 `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@frontend-design` |
+| 网页界面审查员 `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `npx skills add vercel-labs/agent-skills@web-design-guidelines` |
+
+## 内容创作（5）
+
+| 技能 | 来源仓库 | 安装命令 |
+|---|---|---|
+| 小红书文案手 `write-xiaohongshu` | [adjfks/corner-skills](https://github.com/adjfks/corner-skills) | `npx skills add adjfks/corner-skills@write-xiaohongshu` |
+| 故事结构编剧 `sw-story-structure` | [jtydhr88/screenwriting-skills](https://github.com/jtydhr88/screenwriting-skills) | `npx skills add jtydhr88/screenwriting-skills@sw-story-structure` |
+| 提示词工程师 `prompt-engineering-patterns` | [wshobson/agents](https://github.com/wshobson/agents) | `npx skills add wshobson/agents@prompt-engineering-patterns` |
+| 营销文案手 `copywriting` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@copywriting` |
+| 内容策略师 `content-strategy` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@content-strategy` |
+
+## 营销运营（6）
+
+| 技能 | 来源仓库 | 安装命令 |
+|---|---|---|
+| 社媒内容运营 `social-content` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@social-content` |
+| 社群运营 `community-marketing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@community-marketing` |
+| 广告投放 `paid-ads` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@paid-ads` |
+| 广告创意文案 `ad-creative` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@ad-creative` |
+| 邮件营销序列 `email-sequence` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@email-sequence` |
+| SEO 诊断师 `seo-audit` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@seo-audit` |
+
+## 数据分析（5）
+
+| 技能 | 来源仓库 | 安装命令 |
+|---|---|---|
+| Excel 表格助手 `xlsx` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@xlsx` |
+| 数据分析助手 `data-analysis` | [claude-office-skills/skills](https://github.com/claude-office-skills/skills) | `npx skills add claude-office-skills/skills@data-analysis` |
+| 埋点与数据追踪 `analytics-tracking` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@analytics-tracking` |
+| 市场调研 `market-research` | [affaan-m/ecc](https://github.com/affaan-m/ecc) | `npx skills add affaan-m/ecc@market-research` |
+| 创业财务建模 `startup-financial-modeling` | [wshobson/agents](https://github.com/wshobson/agents) | `npx skills add wshobson/agents@startup-financial-modeling` |
+
+## 生活助手（5）
+
+| 技能 | 来源仓库 | 安装命令 |
+|---|---|---|
+| 链接文章总结 `summarize` | [openclaw/openclaw](https://github.com/openclaw/openclaw) | `npx skills add openclaw/openclaw@summarize` |
+| 天气查询 `weather` | [openclaw/openclaw](https://github.com/openclaw/openclaw) | `npx skills add openclaw/openclaw@weather` |
+| GIF 表情包制作 `slack-gif-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@slack-gif-creator` |
+| 海报视觉设计 `canvas-design` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@canvas-design` |
+| 算法艺术生成 `algorithmic-art` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@algorithmic-art` |
