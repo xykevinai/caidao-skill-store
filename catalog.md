@@ -105,3 +105,9 @@
 | GIF 表情包制作 `slack-gif-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@slack-gif-creator` |
 | 海报视觉设计 `canvas-design` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@canvas-design` |
 | 算法艺术生成 `algorithmic-art` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@algorithmic-art` |
+
+## 财道游戏全技能包（站长自研，一键装整套）
+
+| 财道游戏全技能包 `caidao-game-pack` | 财道自研，调度 gamedev-skills 5 个子技能（game-feel/game-ui-ux/level-design/audio-design/input-systems） | 对 Muse 说「帮我安装财道技能商城的财道游戏全技能包」 |
+
+商城总数：65 个（2026-12-16 更新）。
