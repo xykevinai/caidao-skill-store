@@ -107,3 +107,17 @@
 | 连戏审查 `short-drama-review` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-review` |
 
 商城总数：59 个（2026-12-16 更新）。
+
+## 完整短剧全技能（站长自研，一键装整套）
+
+| 完整短剧全技能 `caidao-short-drama` | 财道自研，调度 zenstory-ai/drama-skills 12 个子技能 | 对 Muse 说「帮我安装财道技能商城的完整短剧全技能」 |
+
+## 2026-12-16 每日新增 5 个
+
+- 浏览器自动化特工 `agent-browser`（编程开发）
+- MCP 服务构建师 `mcp-builder`（编程开发）
+- 方案拷问师 `grill-me`（办公效率）
+- 中文去 AI 味 `humanizer-zh`（内容创作）
+- A/B 测试设计师 `ab-testing`（营销运营）
+
+商城总数：65 个（2026-12-16 更新）。
