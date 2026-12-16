@@ -62,7 +62,6 @@
 | 前端设计大师 `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@frontend-design` |
 | 网页界面审查员 `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `npx skills add vercel-labs/agent-skills@web-design-guidelines` |
 | 浏览器自动化特工 `agent-browser`（2026-12-16 新增） | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | `npx skills add vercel-labs/agent-browser@agent-browser` |
-| MCP 服务构建师 `mcp-builder`（2026-12-16 新增） | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@mcp-builder` |
 
 ## 内容创作（6）
 
