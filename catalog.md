@@ -103,7 +103,7 @@
 | 视频提示词 `short-drama-video-prompts` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-video-prompts` |
 | 逐镜生成 `short-drama-produce` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-produce` |
 | 剪辑成片 `short-drama-edit` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-edit` |
-| 对标拆解 `short-drama-benchmark` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-benchmark` |
+| 对标拆解 `short-drama-breakdown` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-breakdown` |
 | 连戏审查 `short-drama-review` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-review` |
 
 商城总数：59 个（2026-12-16 更新）。
