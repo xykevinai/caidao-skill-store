@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-16 · 共 59 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-15 · 共 48 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（7）
 
@@ -14,7 +14,7 @@
 | 推荐裂变计划 `referral-program` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@referral-program` |
 | 技能创造器 `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@skill-creator` |
 
-## 视频制作（18）
+## 视频制作（7）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -24,17 +24,6 @@
 | HyperFrames 网页视频 `hyperframes` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | `npx skills add heygen-com/hyperframes@hyperframes` |
 | 口播视频精剪 `talking-head-recut` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | `npx skills add heygen-com/hyperframes@talking-head-recut` |
 | 短剧分镜助手 `short-drama-storyboard` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-storyboard` |
-| 短剧总控 `short-drama` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama` |
-| 短剧小说分析 `short-drama-novel-analyze` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-novel-analyze` |
-| 短剧故事开发 `short-drama-develop` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-develop` |
-| 短剧剧本写作 `short-drama-write` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-write` |
-| 短剧人物场景设定 `short-drama-assets` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-assets` |
-| 短剧图片提示词 `short-drama-image-prompts` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-image-prompts` |
-| 短剧视频提示词 `short-drama-video-prompts` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-video-prompts` |
-| 短剧生成生产 `short-drama-produce` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-produce` |
-| 短剧剪辑成片 `short-drama-edit` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-edit` |
-| 短剧审查 `short-drama-review` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-review` |
-| 短剧对标拆解 `short-drama-breakdown` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-breakdown` |
 | Remotion 程序化视频 `remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | `npx skills add remotion-dev/skills@remotion-best-practices` |
 
 ## 办公效率（5）
@@ -100,3 +89,21 @@
 | GIF 表情包制作 `slack-gif-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@slack-gif-creator` |
 | 海报视觉设计 `canvas-design` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@canvas-design` |
 | 算法艺术生成 `algorithmic-art` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@algorithmic-art` |
+
+## 短剧流水线（2026-12-16 新增 11 个，zenstory-ai/drama-skills）
+
+| 技能 | 来源 | 安装命令 |
+|---|---|---|
+| 短剧总控 `short-drama` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama` |
+| 拆小说 `short-drama-novel-analyze` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-novel-analyze` |
+| 开发大纲 `short-drama-develop` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-develop` |
+| 写剧本 `short-drama-write` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-write` |
+| 视觉设定/锁长相 `short-drama-assets` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-assets` |
+| 图片提示词 `short-drama-image-prompts` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-image-prompts` |
+| 视频提示词 `short-drama-video-prompts` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-video-prompts` |
+| 逐镜生成 `short-drama-produce` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-produce` |
+| 剪辑成片 `short-drama-edit` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-edit` |
+| 对标拆解 `short-drama-benchmark` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-benchmark` |
+| 连戏审查 `short-drama-review` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-review` |
+
+商城总数：59 个（2026-12-16 更新）。
