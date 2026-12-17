@@ -1,12 +1,13 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-16 · 共 65 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-17 · 共 70 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
-## 赚钱商机（7）
+## 赚钱商机（8）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
 | 财道自媒体系统（站长自研·官方推荐） `caidao-self-media-system` | [xykevinai/caidao-self-media-system](https://github.com/xykevinai/caidao-self-media-system) | `npx skills add xykevinai/caidao-self-media-system` |
+| 财道游戏全技能包（站长自研·一键装整套） `caidao-game-pack` | [xykevinai/caidao-skill-store](https://github.com/xykevinai/caidao-skill-store) | 对 Muse 说「帮我安装财道技能商城的财道游戏全技能包」 |
 | 亚马逊选品研究 `amazon-product-research` | [nexscope-ai/amazon-skills](https://github.com/nexscope-ai/amazon-skills) | `npx skills add nexscope-ai/amazon-skills@amazon-product-research` |
 | 跨境电商运营 `cross-border-ecommerce` | [nexscope-ai/ecommerce-skills](https://github.com/nexscope-ai/ecommerce-skills) | `npx skills add nexscope-ai/ecommerce-skills@cross-border-ecommerce` |
 | 定价策略 `pricing-strategy` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@pricing-strategy` |
@@ -38,7 +39,7 @@
 | 短剧连戏审查 `short-drama-review` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-review` |
 | Remotion 程序化视频 `remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | `npx skills add remotion-dev/skills@remotion-best-practices` |
 
-## 办公效率（6）
+## 办公效率（8）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -49,7 +50,10 @@
 | 任务管理助手 `task-management` | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | `npx skills add anthropics/knowledge-work-plugins@task-management` |
 | 方案拷问师 `grill-me`（2026-12-16 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@grill-me` |
 
-## 编程开发（10）
+| Obsidian 笔记排版 `obsidian-markdown`（2026-12-17 新增） | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | `npx skills add obsidianmd/obsidian-skills@obsidian-markdown` |
+| Obsidian 思维画布 `json-canvas`（2026-12-17 新增） | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | `npx skills add obsidianmd/obsidian-skills@json-canvas` |
+
+## 编程开发（11）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -63,7 +67,10 @@
 | 网页界面审查员 `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `npx skills add vercel-labs/agent-skills@web-design-guidelines` |
 | 浏览器自动化特工 `agent-browser`（2026-12-16 新增） | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | `npx skills add vercel-labs/agent-browser@agent-browser` |
 
-## 内容创作（6）
+| TDD 测试驱动开发 `tdd`（2026-12-17 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@tdd` |
+| 疑难 Bug 诊断 `diagnosing-bugs`（2026-12-17 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@diagnosing-bugs` |
+
+## 内容创作（7）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -73,6 +80,8 @@
 | 营销文案手 `copywriting` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@copywriting` |
 | 内容策略师 `content-strategy` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@content-strategy` |
 | 中文去 AI 味 `humanizer-zh`（2026-12-16 新增） | [op7418/humanizer-zh](https://github.com/op7418/humanizer-zh) | `npx skills add op7418/humanizer-zh@humanizer-zh` |
+
+| 主题配色工厂 `theme-factory`（2026-12-17 新增） | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@theme-factory` |
 
 ## 营销运营（7）
 
@@ -105,9 +114,3 @@
 | GIF 表情包制作 `slack-gif-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@slack-gif-creator` |
 | 海报视觉设计 `canvas-design` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@canvas-design` |
 | 算法艺术生成 `algorithmic-art` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@algorithmic-art` |
-
-## 财道游戏全技能包（站长自研，一键装整套）
-
-| 财道游戏全技能包 `caidao-game-pack` | 财道自研，调度 gamedev-skills 5 个子技能（game-feel/game-ui-ux/level-design/audio-design/input-systems） | 对 Muse 说「帮我安装财道技能商城的财道游戏全技能包」 |
-
-商城总数：65 个（2026-12-16 更新）。
