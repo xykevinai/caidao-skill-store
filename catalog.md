@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-17 · 共 70 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-18 · 共 75 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -39,7 +39,7 @@
 | 短剧连戏审查 `short-drama-review` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-review` |
 | Remotion 程序化视频 `remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | `npx skills add remotion-dev/skills@remotion-best-practices` |
 
-## 办公效率（8）
+## 办公效率（9）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -53,7 +53,8 @@
 | Obsidian 笔记排版 `obsidian-markdown`（2026-12-17 新增） | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | `npx skills add obsidianmd/obsidian-skills@obsidian-markdown` |
 | Obsidian 思维画布 `json-canvas`（2026-12-17 新增） | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | `npx skills add obsidianmd/obsidian-skills@json-canvas` |
 
-## 编程开发（11）
+| Obsidian 数据库视图 `obsidian-bases`（2026-12-18 新增） | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | `npx skills add obsidianmd/obsidian-skills@obsidian-bases` |
+## 编程开发（13）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -70,7 +71,9 @@
 | TDD 测试驱动开发 `tdd`（2026-12-17 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@tdd` |
 | 疑难 Bug 诊断 `diagnosing-bugs`（2026-12-17 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@diagnosing-bugs` |
 
-## 内容创作（7）
+| 原型速验师 `prototype`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@prototype` |
+| 方案拷问·带文档版 `grill-with-docs`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@grill-with-docs` |
+## 内容创作（8）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -83,7 +86,8 @@
 
 | 主题配色工厂 `theme-factory`（2026-12-17 新增） | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@theme-factory` |
 
-## 营销运营（7）
+| 品牌规范生成器 `brand-guidelines-generator`（2026-12-18 新增） | [claude-office-skills/skills](https://github.com/claude-office-skills/skills) | `npx skills add claude-office-skills/skills --skill brand-guidelines-generator` |
+## 营销运营（8）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -95,6 +99,7 @@
 | SEO 诊断师 `seo-audit` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@seo-audit` |
 | A/B 测试设计师 `ab-testing`（2026-12-16 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@ab-testing` |
 
+| 结构化数据标记 `schema-markup`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@schema-markup` |
 ## 数据分析（5）
 
 | 技能 | 来源仓库 | 安装命令 |
