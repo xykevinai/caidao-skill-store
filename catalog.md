@@ -15,7 +15,7 @@
 | 推荐裂变计划 `referral-program` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@referral-program` |
 | 技能创造器 `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@skill-creator` |
 
-## 视频制作（21）
+## 视频制作（19）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -38,8 +38,6 @@
 | 短剧对标拆解 `short-drama-breakdown` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-breakdown` |
 | 短剧连戏审查 `short-drama-review` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-review` |
 | Remotion 程序化视频 `remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | `npx skills add remotion-dev/skills@remotion-best-practices` |
-| 视频逆向拆解（切镜头·分音轨·出复刻方案） `rea-video`（2026-12-18 新增） | [JuneYaooo/rea-video](https://github.com/JuneYaooo/rea-video) | `npx skills add JuneYaooo/rea-video --skill rea-video` |
-| AI 视频复刻（逐镜生成·拼装验货，与 rea-video 串联使用） `ai-video-replica`（2026-12-18 新增） | [hiwise/qm-muse-skill](https://github.com/hiwise/qm-muse-skill) | `npx skills add hiwise/qm-muse-skill --skill ai-video-replica` |
 
 ## 办公效率（9）
 
@@ -75,7 +73,7 @@
 
 | 原型速验师 `prototype`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@prototype` |
 | 方案拷问·带文档版 `grill-with-docs`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@grill-with-docs` |
-## 内容创作（10）
+## 内容创作（12）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -91,6 +89,8 @@
 | 品牌规范生成器 `brand-guidelines-generator`（2026-12-18 新增） | [claude-office-skills/skills](https://github.com/claude-office-skills/skills) | `npx skills add claude-office-skills/skills --skill brand-guidelines-generator` |
 | 节拍式写作 `writing-beats`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-beats` |
 | 文章塑形 `writing-shape`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-shape` |
+| 文案精修 `copy-editing`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@copy-editing` |
+| 碎片写作 `writing-fragments`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-fragments` |
 
 ## 营销运营（9）
 
