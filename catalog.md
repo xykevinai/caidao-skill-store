@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-18 · 共 75 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-18 · 共 79 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -73,7 +73,7 @@
 
 | 原型速验师 `prototype`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@prototype` |
 | 方案拷问·带文档版 `grill-with-docs`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@grill-with-docs` |
-## 内容创作（8）
+## 内容创作（10）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -87,7 +87,10 @@
 | 主题配色工厂 `theme-factory`（2026-12-17 新增） | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@theme-factory` |
 
 | 品牌规范生成器 `brand-guidelines-generator`（2026-12-18 新增） | [claude-office-skills/skills](https://github.com/claude-office-skills/skills) | `npx skills add claude-office-skills/skills --skill brand-guidelines-generator` |
-## 营销运营（8）
+| 节拍式写作 `writing-beats`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-beats` |
+| 文章塑形 `writing-shape`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-shape` |
+
+## 营销运营（9）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -100,7 +103,9 @@
 | A/B 测试设计师 `ab-testing`（2026-12-16 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@ab-testing` |
 
 | 结构化数据标记 `schema-markup`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@schema-markup` |
-## 数据分析（5）
+| 营销心理学 `marketing-psychology`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@marketing-psychology` |
+
+## 数据分析（6）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -109,6 +114,8 @@
 | 埋点与数据追踪 `analytics-tracking` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@analytics-tracking` |
 | 市场调研 `market-research` | [affaan-m/ecc](https://github.com/affaan-m/ecc) | `npx skills add affaan-m/ecc@market-research` |
 | 创业财务建模 `startup-financial-modeling` | [wshobson/agents](https://github.com/wshobson/agents) | `npx skills add wshobson/agents@startup-financial-modeling` |
+
+| 一手资料调研 `research`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@research` |
 
 ## 生活助手（5）
 
