@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-18 · 共 81 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-18 · 共 82 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -92,7 +92,7 @@
 | 文案精修 `copy-editing`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@copy-editing` |
 | 碎片写作 `writing-fragments`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-fragments` |
 
-## 营销运营（9）
+## 营销运营（10）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -106,6 +106,7 @@
 
 | 结构化数据标记 `schema-markup`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@schema-markup` |
 | 营销心理学 `marketing-psychology`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@marketing-psychology` |
+| 引流获客策划 `lead-magnets`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@lead-magnets` |
 
 ## 数据分析（6）
 
