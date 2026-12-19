@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-19 · 共 83 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-19 · 共 88 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -39,7 +39,7 @@
 | 短剧连戏审查 `short-drama-review` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-review` |
 | Remotion 程序化视频 `remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | `npx skills add remotion-dev/skills@remotion-best-practices` |
 
-## 办公效率（9）
+## 办公效率（11）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -54,7 +54,10 @@
 | Obsidian 思维画布 `json-canvas`（2026-12-17 新增） | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | `npx skills add obsidianmd/obsidian-skills@json-canvas` |
 
 | Obsidian 数据库视图 `obsidian-bases`（2026-12-18 新增） | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | `npx skills add obsidianmd/obsidian-skills@obsidian-bases` |
-## 编程开发（13）
+| 会话交接文档 `handoff`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@handoff` |
+| 极简省 Token 模式 `caveman`（2026-12-19 新增） | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | `npx skills add juliusbrussee/caveman@caveman` |
+
+## 编程开发（15）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -73,7 +76,10 @@
 
 | 原型速验师 `prototype`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@prototype` |
 | 方案拷问·带文档版 `grill-with-docs`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@grill-with-docs` |
-## 内容创作（12）
+| 给 Agent 写文档 `writing-for-agents`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-for-agents` |
+| Postgres 数据库最佳实践 `supabase-postgres-best-practices`（2026-12-19 新增） | [supabase/agent-skills](https://github.com/supabase/agent-skills) | `npx skills add supabase/agent-skills@supabase-postgres-best-practices` |
+
+## 内容创作（13）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -91,6 +97,8 @@
 | 文章塑形 `writing-shape`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-shape` |
 | 文案精修 `copy-editing`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@copy-editing` |
 | 碎片写作 `writing-fragments`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-fragments` |
+
+| Apple 流畅界面设计 `apple-design`（2026-12-19 新增） | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `npx skills add emilkowalski/skills@apple-design` |
 
 ## 营销运营（11）
 
