@@ -20,7 +20,7 @@
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
 | 完整短剧全技能（站长自研·一键装整套） `caidao-short-drama` | 财道自研，调度 zenstory-ai/drama-skills 12 个子技能 | 对 Muse 说「帮我安装财道技能商城的完整短剧全技能」 |
-| 财道短剧拆解（站长自研·全主角提示词版：输入剧情拆主角锁定+分镜，时长自填15–300秒，每镜视频/场景/首帧/负面提示词，视频可自接火山方舟等模型API——模型下拉选择、确认保存接入——或跳转即梦/可灵等官网生成） `caidao-short-drama-breakdown`（2026-12-19 新增） | [xykevinai/caidao-short-drama-breakdown](https://github.com/xykevinai/caidao-short-drama-breakdown) | `npx skills add xykevinai/caidao-short-drama-breakdown` |
+| 财道短剧拆解（站长自研·全主角提示词版：输入剧情拆主角锁定+分镜，时长自填15–300秒，每镜视频/场景/首帧/负面提示词，视频可自接火山方舟等模型API——模型下拉选择、确认保存接入、一键检查接口、提交后可离开回来自动查、成片进视频记录、真人脸图被拦自动改纯文字——或跳转即梦/可灵等官网生成） `caidao-short-drama-breakdown`（2026-12-19 新增） | [xykevinai/caidao-short-drama-breakdown](https://github.com/xykevinai/caidao-short-drama-breakdown) | `npx skills add xykevinai/caidao-short-drama-breakdown` |
 | 视频剪辑大师 `video-editing` | [affaan-m/ecc](https://github.com/affaan-m/ecc) | `npx skills add affaan-m/ecc@video-editing` |
 | FFmpeg 影音工坊 `ffmpeg` | [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | `npx skills add digitalsamba/agent-video-toolkit@ffmpeg` |
 | 竖屏短视频工程 `short-form-video` | [iart-ai/tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) | `npx skills add iart-ai/tiktok-video-skills@short-form-video` |
