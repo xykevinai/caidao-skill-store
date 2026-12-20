@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-20 · 共 94 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-20 · 共 95 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -15,7 +15,7 @@
 | 推荐裂变计划 `referral-program` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@referral-program` |
 | 技能创造器 `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@skill-creator` |
 
-## 视频制作（21）
+## 视频制作（22）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -41,9 +41,11 @@
 | Remotion 程序化视频 `remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | `npx skills add remotion-dev/skills@remotion-best-practices` |
 
 | 竖屏短视频脚本 `short-form-video-script`（2026-12-20 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@short-form-video-script` |
+| Muse 视频1:1复刻 `muse-video-replica`（2026-12-20 新增，纯提示词包无脚本；参考视频量数拆解成 Muse 复刻提示词，仅学习/自测/自有素材，商用须授权、不去水印搬运） | [Jasper1277/muse-video-replica](https://github.com/Jasper1277/muse-video-replica) | `npx skills add Jasper1277/muse-video-replica` |
 ## 办公效率（11）
 
 | 技能 | 来源仓库 | 安装命令 |
+
 |---|---|---|
 | Word 文档助手 `docx` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@docx` |
 | PDF 处理助手 `pdf` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@pdf` |
