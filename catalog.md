@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-19 · 共 89 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-20 · 共 94 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -15,7 +15,7 @@
 | 推荐裂变计划 `referral-program` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@referral-program` |
 | 技能创造器 `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@skill-creator` |
 
-## 视频制作（20）
+## 视频制作（21）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -40,6 +40,7 @@
 | 短剧连戏审查 `short-drama-review` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-review` |
 | Remotion 程序化视频 `remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | `npx skills add remotion-dev/skills@remotion-best-practices` |
 
+| 竖屏短视频脚本 `short-form-video-script`（2026-12-20 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@short-form-video-script` |
 ## 办公效率（11）
 
 | 技能 | 来源仓库 | 安装命令 |
@@ -58,7 +59,7 @@
 | 会话交接文档 `handoff`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@handoff` |
 | 极简省 Token 模式 `caveman`（2026-12-19 新增） | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | `npx skills add juliusbrussee/caveman@caveman` |
 
-## 编程开发（15）
+## 编程开发（17）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -80,6 +81,8 @@
 | 给 Agent 写文档 `writing-for-agents`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-for-agents` |
 | Postgres 数据库最佳实践 `supabase-postgres-best-practices`（2026-12-19 新增） | [supabase/agent-skills](https://github.com/supabase/agent-skills) | `npx skills add supabase/agent-skills@supabase-postgres-best-practices` |
 
+| 代码库架构设计 `codebase-design`（2026-12-20 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@codebase-design` |
+| 实施计划写作 `writing-plans`（2026-12-20 新增） | [obra/superpowers](https://github.com/obra/superpowers) | `npx skills add obra/superpowers@writing-plans` |
 ## 内容创作（13）
 
 | 技能 | 来源仓库 | 安装命令 |
@@ -101,7 +104,7 @@
 
 | Apple 流畅界面设计 `apple-design`（2026-12-19 新增） | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `npx skills add emilkowalski/skills@apple-design` |
 
-## 营销运营（11）
+## 营销运营（13）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -118,6 +121,8 @@
 | 引流获客策划 `lead-magnets`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@lead-magnets` |
 | 多平台自动运营发布 `social-publishing`（2026-12-19 新增） | [wshobson/agents](https://github.com/wshobson/agents) | `npx skills add wshobson/agents --skill social-publishing` |
 
+| 营销点子库 `marketing-ideas`（2026-12-20 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@marketing-ideas` |
+| 视频一键发布到社媒 `publish-to-social`（2026-12-20 新增，官方OAuth发布TikTok/Instagram/X，需Agent-Media账号且仅发其生成视频） | [gitroomhq/agent-media](https://github.com/gitroomhq/agent-media) | `npx skills add gitroomhq/agent-media@publish-to-social` |
 ## 数据分析（6）
 
 | 技能 | 来源仓库 | 安装命令 |
