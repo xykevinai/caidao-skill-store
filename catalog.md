@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-20 · 共 95 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-21 · 共 99 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -41,11 +41,10 @@
 | Remotion 程序化视频 `remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | `npx skills add remotion-dev/skills@remotion-best-practices` |
 
 | 竖屏短视频脚本 `short-form-video-script`（2026-12-20 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@short-form-video-script` |
-| Muse 视频1:1复刻 `muse-video-replica`（2026-12-20 新增，纯提示词包无脚本；参考视频量数拆解成 Muse 复刻提示词，仅学习/自测/自有素材，商用须授权、不去水印搬运） | [Jasper1277/muse-video-replica](https://github.com/Jasper1277/muse-video-replica) | `npx skills add Jasper1277/muse-video-replica` |
+| YouTube Shorts 增长脚本 `youtube-shorts`（2026-12-21 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@youtube-shorts` |
 ## 办公效率（11）
 
 | 技能 | 来源仓库 | 安装命令 |
-
 |---|---|---|
 | Word 文档助手 `docx` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@docx` |
 | PDF 处理助手 `pdf` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@pdf` |
@@ -61,7 +60,7 @@
 | 会话交接文档 `handoff`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@handoff` |
 | 极简省 Token 模式 `caveman`（2026-12-19 新增） | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | `npx skills add juliusbrussee/caveman@caveman` |
 
-## 编程开发（17）
+## 编程开发（18）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -85,7 +84,8 @@
 
 | 代码库架构设计 `codebase-design`（2026-12-20 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@codebase-design` |
 | 实施计划写作 `writing-plans`（2026-12-20 新增） | [obra/superpowers](https://github.com/obra/superpowers) | `npx skills add obra/superpowers@writing-plans` |
-## 内容创作（13）
+| Stitch 界面提示词优化 `enhance-prompt`（2026-12-21 新增） | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `npx skills add google-labs-code/stitch-skills@enhance-prompt` |
+## 内容创作（15）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -106,7 +106,9 @@
 
 | Apple 流畅界面设计 `apple-design`（2026-12-19 新增） | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `npx skills add emilkowalski/skills@apple-design` |
 
-## 营销运营（13）
+| 高级感设计系统 `taste-design`（2026-12-21 新增） | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `npx skills add google-labs-code/stitch-skills@taste-design` |
+| 界面文案精修 `better-writing`（2026-12-21 新增） | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `npx skills add jakubkrehel/skills@better-writing` |
+## 营销运营（14）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -125,6 +127,7 @@
 
 | 营销点子库 `marketing-ideas`（2026-12-20 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@marketing-ideas` |
 | 视频一键发布到社媒 `publish-to-social`（2026-12-20 新增，官方OAuth发布TikTok/Instagram/X，需Agent-Media账号且仅发其生成视频） | [gitroomhq/agent-media](https://github.com/gitroomhq/agent-media) | `npx skills add gitroomhq/agent-media@publish-to-social` |
+| 社媒定时发布队列 `scheduling-and-queue`（2026-12-21 新增，自动运营自媒体：经 WoopSocial MCP/API、OAuth 连接本人账号、发布前强制确认，不碰 cookie/stealth；需自备 WoopSocial 账号/API key） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@scheduling-and-queue` |
 ## 数据分析（6）
 
 | 技能 | 来源仓库 | 安装命令 |
