@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-21 · 共 99 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-22 · 共 104 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -60,7 +60,7 @@
 | 会话交接文档 `handoff`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@handoff` |
 | 极简省 Token 模式 `caveman`（2026-12-19 新增） | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | `npx skills add juliusbrussee/caveman@caveman` |
 
-## 编程开发（18）
+## 编程开发（20）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -85,6 +85,8 @@
 | 代码库架构设计 `codebase-design`（2026-12-20 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@codebase-design` |
 | 实施计划写作 `writing-plans`（2026-12-20 新增） | [obra/superpowers](https://github.com/obra/superpowers) | `npx skills add obra/superpowers@writing-plans` |
 | Stitch 界面提示词优化 `enhance-prompt`（2026-12-21 新增） | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `npx skills add google-labs-code/stitch-skills@enhance-prompt` |
+| 网页质量审计 `web-quality-audit`（2026-12-22 新增） | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | `npx skills add addyosmani/web-quality-skills@web-quality-audit` |
+| 无障碍审查 `accessibility`（2026-12-22 新增） | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | `npx skills add addyosmani/web-quality-skills@accessibility` |
 ## 内容创作（15）
 
 | 技能 | 来源仓库 | 安装命令 |
@@ -108,7 +110,7 @@
 
 | 高级感设计系统 `taste-design`（2026-12-21 新增） | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `npx skills add google-labs-code/stitch-skills@taste-design` |
 | 界面文案精修 `better-writing`（2026-12-21 新增） | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `npx skills add jakubkrehel/skills@better-writing` |
-## 营销运营（14）
+## 营销运营（17）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -128,6 +130,9 @@
 | 营销点子库 `marketing-ideas`（2026-12-20 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@marketing-ideas` |
 | 视频一键发布到社媒 `publish-to-social`（2026-12-20 新增，官方OAuth发布TikTok/Instagram/X，需Agent-Media账号且仅发其生成视频） | [gitroomhq/agent-media](https://github.com/gitroomhq/agent-media) | `npx skills add gitroomhq/agent-media@publish-to-social` |
 | 社媒定时发布队列 `scheduling-and-queue`（2026-12-21 新增，自动运营自媒体：经 WoopSocial MCP/API、OAuth 连接本人账号、发布前强制确认，不碰 cookie/stealth；需自备 WoopSocial 账号/API key） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@scheduling-and-queue` |
+| TikTok 营销运营 `tiktok-marketing`（2026-12-22 新增） | [claude-office-skills/skills](https://github.com/claude-office-skills/skills) | `npx skills add claude-office-skills/skills@tiktok-marketing` |
+| TikTok 增长诊断 `tiktok-growth`（2026-12-22 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@tiktok-growth` |
+| 评论回复写手 `reply-and-comment-writer`（2026-12-22 新增，只起草、真人审核后发布，不自动刷互动） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@reply-and-comment-writer` |
 ## 数据分析（6）
 
 | 技能 | 来源仓库 | 安装命令 |
