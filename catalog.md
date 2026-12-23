@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-22 · 共 104 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-23 · 共 109 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -15,7 +15,7 @@
 | 推荐裂变计划 `referral-program` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@referral-program` |
 | 技能创造器 `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@skill-creator` |
 
-## 视频制作（22）
+## 视频制作（24）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -42,6 +42,9 @@
 
 | 竖屏短视频脚本 `short-form-video-script`（2026-12-20 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@short-form-video-script` |
 | YouTube Shorts 增长脚本 `youtube-shorts`（2026-12-21 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@youtube-shorts` |
+| 逐字动画字幕 `caption-animation`（2026-12-23 新增） | [iart-ai/tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) | `npx skills add iart-ai/tiktok-video-skills@caption-animation` |
+| YouTube 封面设计 `thumbnail-design`（2026-12-23 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@thumbnail-design` |
+
 ## 办公效率（11）
 
 | 技能 | 来源仓库 | 安装命令 |
@@ -87,7 +90,7 @@
 | Stitch 界面提示词优化 `enhance-prompt`（2026-12-21 新增） | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `npx skills add google-labs-code/stitch-skills@enhance-prompt` |
 | 网页质量审计 `web-quality-audit`（2026-12-22 新增） | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | `npx skills add addyosmani/web-quality-skills@web-quality-audit` |
 | 无障碍审查 `accessibility`（2026-12-22 新增） | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | `npx skills add addyosmani/web-quality-skills@accessibility` |
-## 内容创作（15）
+## 内容创作（17）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -110,7 +113,10 @@
 
 | 高级感设计系统 `taste-design`（2026-12-21 新增） | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `npx skills add google-labs-code/stitch-skills@taste-design` |
 | 界面文案精修 `better-writing`（2026-12-21 新增） | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `npx skills add jakubkrehel/skills@better-writing` |
-## 营销运营（17）
+| 长文写作 `article-writing`（2026-12-23 新增） | [affaan-m/ecc](https://github.com/affaan-m/ecc) | `npx skills add affaan-m/ecc@article-writing` |
+| 落地页文案 `landing-page-copywriter`（2026-12-23 新增） | [onewave-ai/claude-skills](https://github.com/onewave-ai/claude-skills) | `npx skills add onewave-ai/claude-skills@landing-page-copywriter` |
+
+## 营销运营（18）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -133,6 +139,8 @@
 | TikTok 营销运营 `tiktok-marketing`（2026-12-22 新增） | [claude-office-skills/skills](https://github.com/claude-office-skills/skills) | `npx skills add claude-office-skills/skills@tiktok-marketing` |
 | TikTok 增长诊断 `tiktok-growth`（2026-12-22 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@tiktok-growth` |
 | 评论回复写手 `reply-and-comment-writer`（2026-12-22 新增，只起草、真人审核后发布，不自动刷互动） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@reply-and-comment-writer` |
+| 内容日历 `content-calendar`（2026-12-23 新增，只做排期规划不自动发帖） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@content-calendar` |
+
 ## 数据分析（6）
 
 | 技能 | 来源仓库 | 安装命令 |
