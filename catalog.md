@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-23 · 共 109 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-24 · 共 114 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -63,7 +63,7 @@
 | 会话交接文档 `handoff`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@handoff` |
 | 极简省 Token 模式 `caveman`（2026-12-19 新增） | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | `npx skills add juliusbrussee/caveman@caveman` |
 
-## 编程开发（20）
+## 编程开发（21）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -90,7 +90,9 @@
 | Stitch 界面提示词优化 `enhance-prompt`（2026-12-21 新增） | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | `npx skills add google-labs-code/stitch-skills@enhance-prompt` |
 | 网页质量审计 `web-quality-audit`（2026-12-22 新增） | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | `npx skills add addyosmani/web-quality-skills@web-quality-audit` |
 | 无障碍审查 `accessibility`（2026-12-22 新增） | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | `npx skills add addyosmani/web-quality-skills@accessibility` |
-## 内容创作（17）
+| TypeScript 高级类型 `typescript-advanced-types`（2026-12-24 新增） | [wshobson/agents](https://github.com/wshobson/agents) | `npx skills add wshobson/agents@typescript-advanced-types` |
+
+## 内容创作（18）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -115,8 +117,9 @@
 | 界面文案精修 `better-writing`（2026-12-21 新增） | [jakubkrehel/skills](https://github.com/jakubkrehel/skills) | `npx skills add jakubkrehel/skills@better-writing` |
 | 长文写作 `article-writing`（2026-12-23 新增） | [affaan-m/ecc](https://github.com/affaan-m/ecc) | `npx skills add affaan-m/ecc@article-writing` |
 | 落地页文案 `landing-page-copywriter`（2026-12-23 新增） | [onewave-ai/claude-skills](https://github.com/onewave-ai/claude-skills) | `npx skills add onewave-ai/claude-skills@landing-page-copywriter` |
+| 界面动效选型顾问 `ask-emil`（2026-12-24 新增） | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `npx skills add emilkowalski/skills@ask-emil` |
 
-## 营销运营（18）
+## 营销运营（21）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -140,6 +143,9 @@
 | TikTok 增长诊断 `tiktok-growth`（2026-12-22 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@tiktok-growth` |
 | 评论回复写手 `reply-and-comment-writer`（2026-12-22 新增，只起草、真人审核后发布，不自动刷互动） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@reply-and-comment-writer` |
 | 内容日历 `content-calendar`（2026-12-23 新增，只做排期规划不自动发帖） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@content-calendar` |
+| 达人 UGC 营销策划 `creator-ugc-marketing`（2026-12-24 新增） | [appeeky/aso-skills](https://github.com/appeeky/aso-skills) | `npx skills add appeeky/aso-skills@creator-ugc-marketing` |
+| 一稿多发内容改编 `content-repurposer-sms`（2026-12-24 新增，默认只产出手动排期表，连 BlackTwist MCP 才排期） | [blacktwist/social-media-skills](https://github.com/blacktwist/social-media-skills) | `npx skills add blacktwist/social-media-skills@content-repurposer-sms` |
+| 短视频自然增长教练 `postbridge-social-growth`（2026-12-24 新增） | [giulioco/skills](https://github.com/giulioco/skills) | `npx skills add giulioco/skills@postbridge-social-growth` |
 
 ## 数据分析（6）
 
