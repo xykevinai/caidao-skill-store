@@ -1,8 +1,8 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-24 · 共 114 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-24 · 共 115 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
-## 赚钱商机（8）
+## 赚钱商机（9）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -14,6 +14,7 @@
 | 产品发布策略 `launch-strategy` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@launch-strategy` |
 | 推荐裂变计划 `referral-program` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@referral-program` |
 | 技能创造器 `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@skill-creator` |
+| 财道AI➕自媒体（站长自研·2026-12-24 新增） `caidao-ai-self-media` | [xykevinai/caidao-ai-self-media](https://github.com/xykevinai/caidao-ai-self-media) | `npx skills add xykevinai/caidao-ai-self-media` |
 
 ## 视频制作（24）
 
