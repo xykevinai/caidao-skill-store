@@ -1,8 +1,8 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-24 · 共 115 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-25 · 共 119 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
-## 赚钱商机（9）
+## 赚钱商机（8）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -14,7 +14,6 @@
 | 产品发布策略 `launch-strategy` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@launch-strategy` |
 | 推荐裂变计划 `referral-program` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@referral-program` |
 | 技能创造器 `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@skill-creator` |
-| 财道AI➕自媒体（站长自研·2026-12-24 新增） `caidao-ai-self-media` | [xykevinai/caidao-ai-self-media](https://github.com/xykevinai/caidao-ai-self-media) | `npx skills add xykevinai/caidao-ai-self-media` |
 
 ## 视频制作（24）
 
@@ -64,7 +63,7 @@
 | 会话交接文档 `handoff`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@handoff` |
 | 极简省 Token 模式 `caveman`（2026-12-19 新增） | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | `npx skills add juliusbrussee/caveman@caveman` |
 
-## 编程开发（21）
+## 编程开发（23）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -93,7 +92,10 @@
 | 无障碍审查 `accessibility`（2026-12-22 新增） | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | `npx skills add addyosmani/web-quality-skills@accessibility` |
 | TypeScript 高级类型 `typescript-advanced-types`（2026-12-24 新增） | [wshobson/agents](https://github.com/wshobson/agents) | `npx skills add wshobson/agents@typescript-advanced-types` |
 
-## 内容创作（18）
+| React Native 移动开发最佳实践 `vercel-react-native-skills`（2026-12-25 新增） | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `npx skills add vercel-labs/agent-skills@vercel-react-native-skills` |
+| 系统化查 Bug `systematic-debugging`（2026-12-25 新增） | [obra/superpowers](https://github.com/obra/superpowers) | `npx skills add obra/superpowers@systematic-debugging` |
+
+## 内容创作（20）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -120,7 +122,10 @@
 | 落地页文案 `landing-page-copywriter`（2026-12-23 新增） | [onewave-ai/claude-skills](https://github.com/onewave-ai/claude-skills) | `npx skills add onewave-ai/claude-skills@landing-page-copywriter` |
 | 界面动效选型顾问 `ask-emil`（2026-12-24 新增） | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `npx skills add emilkowalski/skills@ask-emil` |
 
-## 营销运营（21）
+| UI/UX 设计智库 `ui-ux-pro-max`（2026-12-25 新增） | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `npx skills add nextlevelbuilder/ui-ux-pro-max-skill@ui-ux-pro-max` |
+| 前端组件库选型 `pick-ui-library`（2026-12-25 新增） | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `npx skills add emilkowalski/skills@pick-ui-library` |
+
+## 营销运营（22）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -147,6 +152,8 @@
 | 达人 UGC 营销策划 `creator-ugc-marketing`（2026-12-24 新增） | [appeeky/aso-skills](https://github.com/appeeky/aso-skills) | `npx skills add appeeky/aso-skills@creator-ugc-marketing` |
 | 一稿多发内容改编 `content-repurposer-sms`（2026-12-24 新增，默认只产出手动排期表，连 BlackTwist MCP 才排期） | [blacktwist/social-media-skills](https://github.com/blacktwist/social-media-skills) | `npx skills add blacktwist/social-media-skills@content-repurposer-sms` |
 | 短视频自然增长教练 `postbridge-social-growth`（2026-12-24 新增） | [giulioco/skills](https://github.com/giulioco/skills) | `npx skills add giulioco/skills@postbridge-social-growth` |
+
+| 产品营销上下文 `product-marketing`（2026-12-25 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@product-marketing` |
 
 ## 数据分析（6）
 
