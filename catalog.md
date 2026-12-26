@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-25 · 共 119 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-26 · 共 123 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -95,7 +95,7 @@
 | React Native 移动开发最佳实践 `vercel-react-native-skills`（2026-12-25 新增） | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `npx skills add vercel-labs/agent-skills@vercel-react-native-skills` |
 | 系统化查 Bug `systematic-debugging`（2026-12-25 新增） | [obra/superpowers](https://github.com/obra/superpowers) | `npx skills add obra/superpowers@systematic-debugging` |
 
-## 内容创作（20）
+## 内容创作（22）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -124,8 +124,10 @@
 
 | UI/UX 设计智库 `ui-ux-pro-max`（2026-12-25 新增） | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | `npx skills add nextlevelbuilder/ui-ux-pro-max-skill@ui-ux-pro-max` |
 | 前端组件库选型 `pick-ui-library`（2026-12-25 新增） | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `npx skills add emilkowalski/skills@pick-ui-library` |
+| 设计品味学习 `learn-taste`（2026-12-26 新增，把你纠正过的设计决定写成规则，下次不再犯） | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `npx skills add emilkowalski/skills@learn-taste` |
+| 营销图片制作 `image`（2026-12-26 新增，博客头图/社媒图/产品样机/OG图：AI生成、设计工具、截图合成怎么选） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@image` |
 
-## 营销运营（22）
+## 营销运营（24）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -154,6 +156,8 @@
 | 短视频自然增长教练 `postbridge-social-growth`（2026-12-24 新增） | [giulioco/skills](https://github.com/giulioco/skills) | `npx skills add giulioco/skills@postbridge-social-growth` |
 
 | 产品营销上下文 `product-marketing`（2026-12-25 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@product-marketing` |
+| 网站结构规划 `site-architecture`（2026-12-26 新增，页面层级/导航/URL/内链规划，建站改版先理结构） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@site-architecture` |
+| 播客切片分发 `podcast-and-audiograms`（2026-12-26 新增，一期播客拆5-8条带字幕短切片/音频图，按排期发社媒引流回正片；只规划不自动发） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@podcast-and-audiograms` |
 
 ## 数据分析（6）
 
