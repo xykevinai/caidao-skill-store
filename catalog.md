@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-26 · 共 123 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-27 · 共 127 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -63,7 +63,7 @@
 | 会话交接文档 `handoff`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@handoff` |
 | 极简省 Token 模式 `caveman`（2026-12-19 新增） | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | `npx skills add juliusbrussee/caveman@caveman` |
 
-## 编程开发（23）
+## 编程开发（25）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -94,6 +94,8 @@
 
 | React Native 移动开发最佳实践 `vercel-react-native-skills`（2026-12-25 新增） | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `npx skills add vercel-labs/agent-skills@vercel-react-native-skills` |
 | 系统化查 Bug `systematic-debugging`（2026-12-25 新增） | [obra/superpowers](https://github.com/obra/superpowers) | `npx skills add obra/superpowers@systematic-debugging` |
+| 评审循环 `review-loop`（2026-12-27 新增，做完派独立评审子Agent打1-10分、按反馈改到过质量门，默认8分/2-4轮） | [2dmurali/review-loop-skill](https://github.com/2dmurali/review-loop-skill) | `npx skills add 2dmurali/review-loop-skill@review-loop` |
+| React 页面转场动画 `vercel-react-view-transitions`（2026-12-27 新增，Vercel官方：View Transition API做页面/列表/共享元素转场，不用第三方动画库） | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `npx skills add vercel-labs/agent-skills@vercel-react-view-transitions` |
 
 ## 内容创作（22）
 
@@ -127,7 +129,7 @@
 | 设计品味学习 `learn-taste`（2026-12-26 新增，把你纠正过的设计决定写成规则，下次不再犯） | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `npx skills add emilkowalski/skills@learn-taste` |
 | 营销图片制作 `image`（2026-12-26 新增，博客头图/社媒图/产品样机/OG图：AI生成、设计工具、截图合成怎么选） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@image` |
 
-## 营销运营（24）
+## 营销运营（26）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -158,6 +160,8 @@
 | 产品营销上下文 `product-marketing`（2026-12-25 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@product-marketing` |
 | 网站结构规划 `site-architecture`（2026-12-26 新增，页面层级/导航/URL/内链规划，建站改版先理结构） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@site-architecture` |
 | 播客切片分发 `podcast-and-audiograms`（2026-12-26 新增，一期播客拆5-8条带字幕短切片/音频图，按排期发社媒引流回正片；只规划不自动发） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@podcast-and-audiograms` |
+| Instagram Reels 发布规范 `instagram-reels-publishing`（2026-12-27 新增，9:16规格/安全区/封面/发布设置，经 WoopSocial OAuth排期发布，不碰cookie；需自备WoopSocial账号） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@instagram-reels-publishing` |
+| YouTube 发布元数据 `youtube-publishing-and-metadata`（2026-12-27 新增，标题/描述章节/标签/分类隐私/儿童标记，经 WoopSocial OAuth发布，不碰cookie；需自备WoopSocial账号） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@youtube-publishing-and-metadata` |
 
 ## 数据分析（6）
 
