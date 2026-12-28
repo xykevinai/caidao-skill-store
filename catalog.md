@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-27 · 共 127 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-28 · 共 131 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（8）
 
@@ -15,7 +15,7 @@
 | 推荐裂变计划 `referral-program` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@referral-program` |
 | 技能创造器 `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@skill-creator` |
 
-## 视频制作（24）
+## 视频制作（26）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -44,6 +44,8 @@
 | YouTube Shorts 增长脚本 `youtube-shorts`（2026-12-21 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@youtube-shorts` |
 | 逐字动画字幕 `caption-animation`（2026-12-23 新增） | [iart-ai/tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) | `npx skills add iart-ai/tiktok-video-skills@caption-animation` |
 | YouTube 封面设计 `thumbnail-design`（2026-12-23 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@thumbnail-design` |
+| 剪映 CapCut 短视频剪辑 `capcut`（2026-12-28 新增，竖屏快剪/自动字幕/卡点/导出，素材版权与同步授权提醒；真人在 CapCut 执行） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@capcut` |
+| 真人口播拍摄教练 `talking-head-and-piece-to-camera`（2026-12-28 新增，手机口播构图/灯光/提词/批量拍摄，真人拍摄选片） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@talking-head-and-piece-to-camera` |
 
 ## 办公效率（11）
 
@@ -63,7 +65,7 @@
 | 会话交接文档 `handoff`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@handoff` |
 | 极简省 Token 模式 `caveman`（2026-12-19 新增） | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | `npx skills add juliusbrussee/caveman@caveman` |
 
-## 编程开发（25）
+## 编程开发（27）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -71,7 +73,6 @@
 | Phaser 游戏开发 `phaser-core` | [gamedev-skills/awesome-gamedev-agent-skills](https://github.com/gamedev-skills/awesome-gamedev-agent-skills) | `npx skills add gamedev-skills/awesome-gamedev-agent-skills@phaser-core` |
 | Chrome 插件开发 `chrome-extensions` | [googlechrome/modern-web-guidance](https://github.com/googlechrome/modern-web-guidance) | `npx skills add googlechrome/modern-web-guidance@chrome-extensions` |
 | React 性能优化 `vercel-react-best-practices` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `npx skills add vercel-labs/agent-skills@vercel-react-best-practices` |
-| 代码审查员 `code-review` | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@code-review` |
 | 网页自动化测试 `webapp-testing` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@webapp-testing` |
 | 前端设计大师 `frontend-design` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@frontend-design` |
 | 网页界面审查员 `web-design-guidelines` | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `npx skills add vercel-labs/agent-skills@web-design-guidelines` |
@@ -96,6 +97,9 @@
 | 系统化查 Bug `systematic-debugging`（2026-12-25 新增） | [obra/superpowers](https://github.com/obra/superpowers) | `npx skills add obra/superpowers@systematic-debugging` |
 | 评审循环 `review-loop`（2026-12-27 新增，做完派独立评审子Agent打1-10分、按反馈改到过质量门，默认8分/2-4轮） | [2dmurali/review-loop-skill](https://github.com/2dmurali/review-loop-skill) | `npx skills add 2dmurali/review-loop-skill@review-loop` |
 | React 页面转场动画 `vercel-react-view-transitions`（2026-12-27 新增，Vercel官方：View Transition API做页面/列表/共享元素转场，不用第三方动画库） | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | `npx skills add vercel-labs/agent-skills@vercel-react-view-transitions` |
+| 增量切片开发 `incremental-implementation`（2026-12-28 新增，大改动拆成可验证小步、每步测试提交，不一次写一大坨） | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `npx skills add addyosmani/agent-skills@incremental-implementation` |
+| 规格驱动开发 `spec-driven-development`（2026-12-28 新增，先写规格/PRD再动手，每阶段人工确认门） | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `npx skills add addyosmani/agent-skills@spec-driven-development` |
+| API 与接口设计 `api-and-interface-design`（2026-12-28 新增，稳定易用的接口契约/错误格式/边界校验/版本演进） | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `npx skills add addyosmani/agent-skills@api-and-interface-design` |
 
 ## 内容创作（22）
 
