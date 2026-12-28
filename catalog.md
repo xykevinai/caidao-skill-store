@@ -1,13 +1,14 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-28 · 共 131 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-28 · 共 133 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
-## 赚钱商机（8）
+## 赚钱商机（9）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
 | 财道自媒体系统（站长自研·官方推荐） `caidao-self-media-system` | [xykevinai/caidao-self-media-system](https://github.com/xykevinai/caidao-self-media-system) | `npx skills add xykevinai/caidao-self-media-system` |
 | 财道游戏全技能包（站长自研·一键装整套） `caidao-game-pack` | [xykevinai/caidao-skill-store](https://github.com/xykevinai/caidao-skill-store) | 对 Muse 说「帮我安装财道技能商城的财道游戏全技能包」 |
+| 微信红包封面制作（站长自研·2026-12-28 新增，AI生成原图→957×1278≤500KB导出→模拟预览查遮挡，批量出款；上架售卖门槛如实标注，不倒卖领取码） `wechat-red-packet-cover` | [xykevinai/caidao-skill-store](https://github.com/xykevinai/caidao-skill-store) | 对 Muse 说「帮我安装财道技能商城的微信红包封面制作」 |
 | 亚马逊选品研究 `amazon-product-research` | [nexscope-ai/amazon-skills](https://github.com/nexscope-ai/amazon-skills) | `npx skills add nexscope-ai/amazon-skills@amazon-product-research` |
 | 跨境电商运营 `cross-border-ecommerce` | [nexscope-ai/ecommerce-skills](https://github.com/nexscope-ai/ecommerce-skills) | `npx skills add nexscope-ai/ecommerce-skills@cross-border-ecommerce` |
 | 定价策略 `pricing-strategy` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@pricing-strategy` |
@@ -15,7 +16,7 @@
 | 推荐裂变计划 `referral-program` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@referral-program` |
 | 技能创造器 `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@skill-creator` |
 
-## 视频制作（26）
+## 视频制作（27）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -46,6 +47,7 @@
 | YouTube 封面设计 `thumbnail-design`（2026-12-23 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@thumbnail-design` |
 | 剪映 CapCut 短视频剪辑 `capcut`（2026-12-28 新增，竖屏快剪/自动字幕/卡点/导出，素材版权与同步授权提醒；真人在 CapCut 执行） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@capcut` |
 | 真人口播拍摄教练 `talking-head-and-piece-to-camera`（2026-12-28 新增，手机口播构图/灯光/提词/批量拍摄，真人拍摄选片） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@talking-head-and-piece-to-camera` |
+| VoxCPM2 配音（站长自研·2026-12-28 新增，基于开源 VoxCPM2：文字设计音色/授权声音克隆/情绪语速/批量配音对轴字幕；需 GPU 8GB 显存或苹果 16GB 内存，克隆仅限本人或已授权声音） `voxcpm-dubbing` | [xykevinai/caidao-skill-store](https://github.com/xykevinai/caidao-skill-store) | 对 Muse 说「帮我安装财道技能商城的VoxCPM2配音」 |
 
 ## 办公效率（11）
 
