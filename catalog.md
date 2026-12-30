@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-29 · 共 138 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-30 · 共 141 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（9）
 
@@ -39,7 +39,6 @@
 | 短剧剪辑成片 `short-drama-edit` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-edit` |
 | 短剧对标拆解 `short-drama-breakdown` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-breakdown` |
 | 短剧连戏审查 `short-drama-review` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-review` |
-| Remotion 程序化视频 `remotion-best-practices` | [remotion-dev/skills](https://github.com/remotion-dev/skills) | `npx skills add remotion-dev/skills@remotion-best-practices` |
 
 | 竖屏短视频脚本 `short-form-video-script`（2026-12-20 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@short-form-video-script` |
 | YouTube Shorts 增长脚本 `youtube-shorts`（2026-12-21 新增） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@youtube-shorts` |
@@ -50,6 +49,8 @@
 | VoxCPM2 配音（站长自研·2026-12-28 新增，基于开源 VoxCPM2：文字设计音色/授权声音克隆/情绪语速/批量配音对轴字幕；需 GPU 8GB 显存或苹果 16GB 内存，克隆仅限本人或已授权声音） `voxcpm-dubbing` | [xykevinai/caidao-skill-store](https://github.com/xykevinai/caidao-skill-store) | 对 Muse 说「帮我安装财道技能商城的VoxCPM2配音」 |
 
 | Instagram Reels 脚本 `reels-script`（2026-12-29 新增，3秒钩子/静音先行/完播与转发设计，输出可拍分镜表，真人拍摄） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@reels-script` |
+| 无露脸讲解视频 `higgsfield-faceless-video`（2026-12-30 新增，选题→旁白配音→画面生成→字幕合成成片，适合知识讲解/故事/儿童音乐视频；需自备 Higgsfield 账号与额度、ffmpeg，生成前先估成本确认） | [higgsfield-ai/skills](https://github.com/higgsfield-ai/skills) | `npx skills add higgsfield-ai/skills@higgsfield-faceless-video` |
+
 ## 办公效率（11）
 
 | 技能 | 来源仓库 | 安装命令 |
@@ -68,7 +69,7 @@
 | 会话交接文档 `handoff`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@handoff` |
 | 极简省 Token 模式 `caveman`（2026-12-19 新增） | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | `npx skills add juliusbrussee/caveman@caveman` |
 
-## 编程开发（29）
+## 编程开发（30）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -106,7 +107,9 @@
 
 | 决策记录与文档防过期 `documentation-and-adrs`（2026-12-29 新增，ADR记录为什么这样选、查文档与代码脱节） | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | `npx skills add addyosmani/agent-skills@documentation-and-adrs` |
 | 完成前验证 `verification-before-completion`（2026-12-29 新增，没跑验证命令不许说做完了，先证据后结论） | [obra/superpowers](https://github.com/obra/superpowers) | `npx skills add obra/superpowers@verification-before-completion` |
-## 内容创作（23）
+| Cloudflare 应用启动配置 `cloudflare-app-bootstrap`（2026-12-30 新增，Cloudflare官方：把 Workers 应用的绑定/密钥/初始数据接通并验证第一个真实请求，本地先跑通再谈部署） | [cloudflare/skills](https://github.com/cloudflare/skills) | `npx skills add cloudflare/skills@cloudflare-app-bootstrap` |
+
+## 内容创作（24）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -139,7 +142,9 @@
 | 营销图片制作 `image`（2026-12-26 新增，博客头图/社媒图/产品样机/OG图：AI生成、设计工具、截图合成怎么选） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@image` |
 
 | 图文轮播帖写作 `carousel-writer`（2026-12-29 新增，封面钩子+一页一观点，适合小红书/IG图文收藏帖，只写稿不自动发） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@carousel-writer` |
-## 营销运营（27）
+| 爆款钩子开头 `hook-writer`（2026-12-30 新增，短视频前3秒/图文首行/封面大字/标题开头：一次给5-10个不同机制的候选并打分，钩子必须与内容相符不标题党，只写稿不自动发） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@hook-writer` |
+
+## 营销运营（28）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -174,6 +179,8 @@
 | YouTube 发布元数据 `youtube-publishing-and-metadata`（2026-12-27 新增，标题/描述章节/标签/分类隐私/儿童标记，经 WoopSocial OAuth发布，不碰cookie；需自备WoopSocial账号） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@youtube-publishing-and-metadata` |
 
 | 新用户上手激活 `onboarding`（2026-12-29 新增，注册后最快到 aha 时刻、清单与空状态设计） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@onboarding` |
+| 付费墙与升级转化 `paywalls`（2026-12-30 新增，免费转付费/试用到期/功能锁定/用量上限的升级屏设计：先给价值再开口、留好退出路，不承诺收入） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@paywalls` |
+
 ## 数据分析（6）
 
 | 技能 | 来源仓库 | 安装命令 |
