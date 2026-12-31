@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-30 · 共 141 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2026-12-31 · 共 141 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（9）
 
@@ -69,7 +69,7 @@
 | 会话交接文档 `handoff`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@handoff` |
 | 极简省 Token 模式 `caveman`（2026-12-19 新增） | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | `npx skills add juliusbrussee/caveman@caveman` |
 
-## 编程开发（30）
+## 编程开发（32）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -109,7 +109,10 @@
 | 完成前验证 `verification-before-completion`（2026-12-29 新增，没跑验证命令不许说做完了，先证据后结论） | [obra/superpowers](https://github.com/obra/superpowers) | `npx skills add obra/superpowers@verification-before-completion` |
 | Cloudflare 应用启动配置 `cloudflare-app-bootstrap`（2026-12-30 新增，Cloudflare官方：把 Workers 应用的绑定/密钥/初始数据接通并验证第一个真实请求，本地先跑通再谈部署） | [cloudflare/skills](https://github.com/cloudflare/skills) | `npx skills add cloudflare/skills@cloudflare-app-bootstrap` |
 
-## 内容创作（24）
+| Vercel AI SDK 开发 `ai-sdk`（2026-12-31 新增，Vercel官方：文本/流式/结构化输出/工具调用/Agent/图片语音视频生成，按已装版本查文档；需自备模型API key或AI Gateway） | [vercel/ai](https://github.com/vercel/ai) | `npx skills add vercel/ai@ai-sdk` |
+| Prisma 数据库查询 `prisma-client-api`（2026-12-31 新增，Prisma官方：增删改查/筛选分页/关系/事务/安全原生SQL参考） | [prisma/skills](https://github.com/prisma/skills) | `npx skills add prisma/skills@prisma-client-api` |
+
+## 内容创作（23）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -125,7 +128,6 @@
 | 品牌规范生成器 `brand-guidelines-generator`（2026-12-18 新增） | [claude-office-skills/skills](https://github.com/claude-office-skills/skills) | `npx skills add claude-office-skills/skills --skill brand-guidelines-generator` |
 | 节拍式写作 `writing-beats`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-beats` |
 | 文章塑形 `writing-shape`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-shape` |
-| 文案精修 `copy-editing`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@copy-editing` |
 | 碎片写作 `writing-fragments`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@writing-fragments` |
 
 | Apple 流畅界面设计 `apple-design`（2026-12-19 新增） | [emilkowalski/skills](https://github.com/emilkowalski/skills) | `npx skills add emilkowalski/skills@apple-design` |
@@ -144,16 +146,14 @@
 | 图文轮播帖写作 `carousel-writer`（2026-12-29 新增，封面钩子+一页一观点，适合小红书/IG图文收藏帖，只写稿不自动发） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@carousel-writer` |
 | 爆款钩子开头 `hook-writer`（2026-12-30 新增，短视频前3秒/图文首行/封面大字/标题开头：一次给5-10个不同机制的候选并打分，钩子必须与内容相符不标题党，只写稿不自动发） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@hook-writer` |
 
-## 营销运营（28）
+## 营销运营（27）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
-| 社媒内容运营 `social-content` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@social-content` |
 | 社群运营 `community-marketing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@community-marketing` |
 | 广告投放 `paid-ads` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@paid-ads` |
 | 广告创意文案 `ad-creative` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@ad-creative` |
 | 邮件营销序列 `email-sequence` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@email-sequence` |
-| SEO 诊断师 `seo-audit` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@seo-audit` |
 | A/B 测试设计师 `ab-testing`（2026-12-16 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@ab-testing` |
 
 | 结构化数据标记 `schema-markup`（2026-12-18 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@schema-markup` |
@@ -172,7 +172,6 @@
 | 一稿多发内容改编 `content-repurposer-sms`（2026-12-24 新增，默认只产出手动排期表，连 BlackTwist MCP 才排期） | [blacktwist/social-media-skills](https://github.com/blacktwist/social-media-skills) | `npx skills add blacktwist/social-media-skills@content-repurposer-sms` |
 | 短视频自然增长教练 `postbridge-social-growth`（2026-12-24 新增） | [giulioco/skills](https://github.com/giulioco/skills) | `npx skills add giulioco/skills@postbridge-social-growth` |
 
-| 产品营销上下文 `product-marketing`（2026-12-25 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@product-marketing` |
 | 网站结构规划 `site-architecture`（2026-12-26 新增，页面层级/导航/URL/内链规划，建站改版先理结构） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@site-architecture` |
 | 播客切片分发 `podcast-and-audiograms`（2026-12-26 新增，一期播客拆5-8条带字幕短切片/音频图，按排期发社媒引流回正片；只规划不自动发） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@podcast-and-audiograms` |
 | Instagram Reels 发布规范 `instagram-reels-publishing`（2026-12-27 新增，9:16规格/安全区/封面/发布设置，经 WoopSocial OAuth排期发布，不碰cookie；需自备WoopSocial账号） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@instagram-reels-publishing` |
@@ -180,6 +179,9 @@
 
 | 新用户上手激活 `onboarding`（2026-12-29 新增，注册后最快到 aha 时刻、清单与空状态设计） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@onboarding` |
 | 付费墙与升级转化 `paywalls`（2026-12-30 新增，免费转付费/试用到期/功能锁定/用量上限的升级屏设计：先给价值再开口、留好退出路，不承诺收入） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@paywalls` |
+
+| 免费工具引流策略 `free-tools`（2026-12-31 新增，用免费计算器/生成器/检测器引流获客做SEO：选题验证/留资/MVP/评分卡） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@free-tools` |
+| 报价产品包设计 `offers`（2026-12-31 新增，服务/课程/咨询报价包：核心交付/赠品/保障/真实稀缺/付款方式，反虚假倒计时） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@offers` |
 
 ## 数据分析（6）
 
