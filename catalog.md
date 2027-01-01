@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2026-12-31 · 共 141 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2027-01-01 · 共 144 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（9）
 
@@ -112,7 +112,7 @@
 | Vercel AI SDK 开发 `ai-sdk`（2026-12-31 新增，Vercel官方：文本/流式/结构化输出/工具调用/Agent/图片语音视频生成，按已装版本查文档；需自备模型API key或AI Gateway） | [vercel/ai](https://github.com/vercel/ai) | `npx skills add vercel/ai@ai-sdk` |
 | Prisma 数据库查询 `prisma-client-api`（2026-12-31 新增，Prisma官方：增删改查/筛选分页/关系/事务/安全原生SQL参考） | [prisma/skills](https://github.com/prisma/skills) | `npx skills add prisma/skills@prisma-client-api` |
 
-## 内容创作（23）
+## 内容创作（26）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -145,13 +145,15 @@
 
 | 图文轮播帖写作 `carousel-writer`（2026-12-29 新增，封面钩子+一页一观点，适合小红书/IG图文收藏帖，只写稿不自动发） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@carousel-writer` |
 | 爆款钩子开头 `hook-writer`（2026-12-30 新增，短视频前3秒/图文首行/封面大字/标题开头：一次给5-10个不同机制的候选并打分，钩子必须与内容相符不标题党，只写稿不自动发） | [social-media-skills/skills](https://github.com/social-media-skills/skills) | `npx skills add social-media-skills/skills@hook-writer` |
+| LinkedIn 代写手 `linkedin-ghostwriting`（2027-01-01 新增，先访谈挖真实数字/观点/方法再给3-5钩子选一，写B2B LinkedIn帖，只写稿不自动发） | [samber/cc-skills](https://github.com/samber/cc-skills) | `npx skills add samber/cc-skills@linkedin-ghostwriting` |
+| Substack 通讯代写 `substack-ghostwriting`（2027-01-01 新增，邮件型通讯/网页型长文、声音校准、5标题+3开头、Notes预告与免费付费切分，只写稿不自动发） | [samber/cc-skills](https://github.com/samber/cc-skills) | `npx skills add samber/cc-skills@substack-ghostwriting` |
+| 技术文章写作 `technical-article-writer`（2027-01-01 新增，教程/复盘/基准/踩坑文先访谈定论点，10标题+结构正文） | [samber/cc-skills](https://github.com/samber/cc-skills) | `npx skills add samber/cc-skills@technical-article-writer` |
 
 ## 营销运营（27）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
 | 社群运营 `community-marketing` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@community-marketing` |
-| 广告投放 `paid-ads` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@paid-ads` |
 | 广告创意文案 `ad-creative` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@ad-creative` |
 | 邮件营销序列 `email-sequence` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@email-sequence` |
 | A/B 测试设计师 `ab-testing`（2026-12-16 新增） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@ab-testing` |
@@ -182,6 +184,7 @@
 
 | 免费工具引流策略 `free-tools`（2026-12-31 新增，用免费计算器/生成器/检测器引流获客做SEO：选题验证/留资/MVP/评分卡） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@free-tools` |
 | 报价产品包设计 `offers`（2026-12-31 新增，服务/课程/咨询报价包：核心交付/赠品/保障/真实稀缺/付款方式，反虚假倒计时） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@offers` |
+| 新闻稿写作 `press-release-writer`（2027-01-01 新增，产品发布/合作/里程碑新闻稿，倒金字塔、真新闻角度、不写广告腔；Snyk LOW，ZeroLeaks 1项提醒） | [samber/cc-skills](https://github.com/samber/cc-skills) | `npx skills add samber/cc-skills@press-release-writer` |
 
 ## 数据分析（6）
 
