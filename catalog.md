@@ -1,6 +1,6 @@
 # 财道 Muse 技能商城 · 已审核目录
 
-快照日期：2027-01-01 · 共 144 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
+快照日期：2027-01-02 · 共 147 个免费开源技能 · 八大分类。安装前仍须按 SKILL.md 铁律复核来源与 SKILL.md 全文。
 
 ## 赚钱商机（9）
 
@@ -16,7 +16,7 @@
 | 推荐裂变计划 `referral-program` | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@referral-program` |
 | 技能创造器 `skill-creator` | [anthropics/skills](https://github.com/anthropics/skills) | `npx skills add anthropics/skills@skill-creator` |
 
-## 视频制作（28）
+## 视频制作（27）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -25,7 +25,6 @@
 | 视频剪辑大师 `video-editing` | [affaan-m/ecc](https://github.com/affaan-m/ecc) | `npx skills add affaan-m/ecc@video-editing` |
 | FFmpeg 影音工坊 `ffmpeg` | [digitalsamba/agent-video-toolkit](https://github.com/digitalsamba/agent-video-toolkit) | `npx skills add digitalsamba/agent-video-toolkit@ffmpeg` |
 | 竖屏短视频工程 `short-form-video` | [iart-ai/tiktok-video-skills](https://github.com/iart-ai/tiktok-video-skills) | `npx skills add iart-ai/tiktok-video-skills@short-form-video` |
-| HyperFrames 网页视频 `hyperframes` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | `npx skills add heygen-com/hyperframes@hyperframes` |
 | 口播视频精剪 `talking-head-recut` | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | `npx skills add heygen-com/hyperframes@talking-head-recut` |
 | 短剧分镜助手 `short-drama-storyboard` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama-storyboard` |
 | 短剧总控 `short-drama` | [zenstory-ai/drama-skills](https://github.com/zenstory-ai/drama-skills) | `npx skills add zenstory-ai/drama-skills@short-drama` |
@@ -69,7 +68,7 @@
 | 会话交接文档 `handoff`（2026-12-19 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@handoff` |
 | 极简省 Token 模式 `caveman`（2026-12-19 新增） | [juliusbrussee/caveman](https://github.com/juliusbrussee/caveman) | `npx skills add juliusbrussee/caveman@caveman` |
 
-## 编程开发（32）
+## 编程开发（33）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -112,7 +111,9 @@
 | Vercel AI SDK 开发 `ai-sdk`（2026-12-31 新增，Vercel官方：文本/流式/结构化输出/工具调用/Agent/图片语音视频生成，按已装版本查文档；需自备模型API key或AI Gateway） | [vercel/ai](https://github.com/vercel/ai) | `npx skills add vercel/ai@ai-sdk` |
 | Prisma 数据库查询 `prisma-client-api`（2026-12-31 新增，Prisma官方：增删改查/筛选分页/关系/事务/安全原生SQL参考） | [prisma/skills](https://github.com/prisma/skills) | `npx skills add prisma/skills@prisma-client-api` |
 
-## 内容创作（26）
+| Git 规范提交 `git-commit`（2027-01-02 新增，GitHub 官方 awesome-copilot：按 Conventional Commits 看 diff 分逻辑提交、防误提交密钥、不自动 push/改历史） | [github/awesome-copilot](https://github.com/github/awesome-copilot) | `npx skills add github/awesome-copilot@git-commit` |
+
+## 内容创作（27）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -149,7 +150,9 @@
 | Substack 通讯代写 `substack-ghostwriting`（2027-01-01 新增，邮件型通讯/网页型长文、声音校准、5标题+3开头、Notes预告与免费付费切分，只写稿不自动发） | [samber/cc-skills](https://github.com/samber/cc-skills) | `npx skills add samber/cc-skills@substack-ghostwriting` |
 | 技术文章写作 `technical-article-writer`（2027-01-01 新增，教程/复盘/基准/踩坑文先访谈定论点，10标题+结构正文） | [samber/cc-skills](https://github.com/samber/cc-skills) | `npx skills add samber/cc-skills@technical-article-writer` |
 
-## 营销运营（27）
+| 文章钩子开头 `copywriting-hooks`（2027-01-02 新增，18种长文开头/标题钩子、3-4种不同机制各2候选，只写稿不自动发；英文/法文方法，中文需适配） | [samber/cc-skills](https://github.com/samber/cc-skills) | `npx skills add samber/cc-skills@copywriting-hooks` |
+
+## 营销运营（28）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -186,7 +189,9 @@
 | 报价产品包设计 `offers`（2026-12-31 新增，服务/课程/咨询报价包：核心交付/赠品/保障/真实稀缺/付款方式，反虚假倒计时） | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | `npx skills add coreyhaines31/marketingskills@offers` |
 | 新闻稿写作 `press-release-writer`（2027-01-01 新增，产品发布/合作/里程碑新闻稿，倒金字塔、真新闻角度、不写广告腔；Snyk LOW，ZeroLeaks 1项提醒） | [samber/cc-skills](https://github.com/samber/cc-skills) | `npx skills add samber/cc-skills@press-release-writer` |
 
-## 数据分析（6）
+| 文章结尾 CTA 设计 `copywriting-cta`（2027-01-02 新增，先访谈定唯一目标/读者关系，再给文案+版式+A/B测试+无障碍检查，反虚假紧迫感） | [samber/cc-skills](https://github.com/samber/cc-skills) | `npx skills add samber/cc-skills@copywriting-cta` |
+
+## 数据分析（7）
 
 | 技能 | 来源仓库 | 安装命令 |
 |---|---|---|
@@ -197,6 +202,8 @@
 | 创业财务建模 `startup-financial-modeling` | [wshobson/agents](https://github.com/wshobson/agents) | `npx skills add wshobson/agents@startup-financial-modeling` |
 
 | 一手资料调研 `research`（2026-12-18 新增） | [mattpocock/skills](https://github.com/mattpocock/skills) | `npx skills add mattpocock/skills@research` |
+
+| 数据可视化 `data-visualization`（2027-01-02 新增，Anthropic 官方：选对图表类型、Python matplotlib/seaborn/plotly 模板、色盲友好与无障碍） | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | `npx skills add anthropics/knowledge-work-plugins@data-visualization` |
 
 ## 生活助手（5）
 
